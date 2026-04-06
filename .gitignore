@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Salida del scraper (se regenera con `node src/index.js`)
+data/output.json
+results.json
+
+# Variables de entorno (por si más adelante guardás claves aquí)
+.env
+.env.*
+
+# Logs y cachés habituales de Node
+*.log
+npm-debug.log*
+
+# Playwright (si más adelante usás reportes o traces en el proyecto)
+playwright-report/
+test-results/
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
